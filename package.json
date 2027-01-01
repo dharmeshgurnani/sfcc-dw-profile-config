@@ -193,6 +193,6 @@
     "@types/node": "^26.6.6",
     "@types/vscode": "^1.83.0",
     "esbuild": "^0.20.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
